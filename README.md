@@ -69,7 +69,7 @@ Then I raced it against the TCP in Linux. On a slow link TCP still wins, 9.38 Mb
 
 ### Isla Blanca
 
-A booking site for a small resort in Ibiza, with a 360° walk through the villa and a price that changes as you add to your stay.
+A booking site for a small resort in Ibiza that doesn’t exist, with a 360° walk through the villa and a price that changes as you add to your stay.
 
 Two people can press Book in the same second. I didn’t want to trust my own code with that, so the database refuses to sell a night twice.
 
