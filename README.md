@@ -17,6 +17,18 @@ My [portfolio](https://andrewtechtips.github.io/Portfolio-Website/) has the long
 
 ## Projects
 
+<a href="https://andrewtechtips.github.io/Portfolio-Website/#leadlens"><img align="left" width="46%" src="assets/leadlens.webp" alt="A red heartbeat on ECG paper" /></a>
+
+### LeadLens
+
+My bachelor’s thesis. Once an ECG is printed, it stops being data and becomes a picture. LeadLens starts from a phone photo of that paper and recovers the signal.
+
+What I do with the signal afterwards is the part I like most, and I’ll write about it once I’ve defended the thesis.
+
+[LeadLens in my portfolio](https://andrewtechtips.github.io/Portfolio-Website/#leadlens)
+
+<br clear="all" /><br />
+
 <a href="https://andrewtechtips.github.io/Portfolio-Website/foreshake/"><img align="right" width="46%" src="assets/foreshake.webp" alt="A relief map of Romania on a brass medal" /></a>
 
 ### Foreshake
@@ -37,7 +49,7 @@ Take a photo of your plate and get the calories and macros of everything on it.
 
 I used to look each ingredient up in a nutrition database. On twenty real meal descriptions that was typically off by 16.5%. The model alone was off by 2.6%, so I switched the database off.
 
-[How I built Iron Log](https://andrewtechtips.github.io/Portfolio-Website/iron-log/) &emsp; [Open the app](https://andrewtechtips.github.io/calorie-tracker/) &emsp; [Iron Log code](https://github.com/AndrewTechTips/calorie-tracker)
+[How I built Iron Log](https://andrewtechtips.github.io/Portfolio-Website/iron-log/) &emsp; [Iron Log code](https://github.com/AndrewTechTips/calorie-tracker)
 
 <br clear="all" /><br />
 
@@ -45,7 +57,7 @@ I used to look each ingredient up in a nutrition database. On twenty real meal d
 
 ### IoT Vision Hub
 
-It watches the cameras you already own, tells people from shadows, and calls your phone when somebody lingers at the door. The video never has to leave your network.
+It watches the cameras you already own, tells people from shadows, and sends an alert to your phone when somebody lingers at the door. The video never has to leave your network.
 
 It started as a small script that could email me five photos because one person walked past.
 
@@ -57,7 +69,7 @@ It started as a small script that could email me five photos because one person 
 
 ### Reliable UDP
 
-UDP throws packets at the network and hopes. I wrote the part that checks what got lost, sends it again and knows when to slow down, in plain Python.
+UDP sends packets and never checks if they arrived. I wrote the part that does, in plain Python. It notices what got lost, sends it again and slows down when the network is full.
 
 Then I raced it against the TCP in Linux. On a slow link TCP still wins, 9.38 Mbit/s to my 7.25.
 
@@ -77,27 +89,17 @@ Two people can press Book in the same second. I didn’t want to trust my own co
 
 <br clear="all" /><br />
 
-<a href="https://andrewtechtips.github.io/Portfolio-Website/#leadlens"><img align="left" width="46%" src="assets/leadlens.webp" alt="A red heartbeat on ECG paper" /></a>
+## Smaller projects
 
-### LeadLens
-
-My bachelor’s thesis. Once an ECG is printed, it stops being data and becomes a picture. LeadLens starts from a phone photo of that paper and recovers the signal.
-
-I’ll write more about it once I’ve defended it.
-
-<br clear="all" /><br />
-
-## Smaller ones I still like
-
-- [Commons](https://github.com/AndrewTechTips/social-feed-application), a small public square where you can read, post, comment and vote ([open Commons](https://andrewtechtips.github.io/social-feed-application/))
-- [TCP congestion lab](https://github.com/AndrewTechTips/tcp-congestion-lab), where six protocols share one bad router and you watch every packet it drops
-- [ODE Solver](https://github.com/AndrewTechTips/Project_Calcul_Numeric), where three methods chase the exact answer of an equation you type ([open the solver](https://numerical-flow.streamlit.app/))
+- [Commons](https://github.com/AndrewTechTips/social-feed-application), a small social site where you can read, post, comment and vote ([open Commons](https://andrewtechtips.github.io/social-feed-application/))
+- [TCP congestion lab](https://github.com/AndrewTechTips/tcp-congestion-lab), where six protocols send data through the same bad router and you see every packet it drops
+- [ODE Solver](https://github.com/AndrewTechTips/Project_Calcul_Numeric), where you type a differential equation and compare three numerical methods with the exact answer ([open the solver](https://numerical-flow.streamlit.app/))
 
 The rest are in the [repositories](https://github.com/AndrewTechTips?tab=repositories), all the way down to [the first page I ever made](https://github.com/AndrewTechTips/odin-recipes), a list of recipes.
 
 ## What I work with
 
-Python, FastAPI and PostgreSQL on the server. TypeScript and React in the browser, or plain JavaScript when that is enough. PyTorch for the models. Docker and GitHub Actions to get it out, pytest and Playwright to sleep at night.
+Python, FastAPI and PostgreSQL on the server. TypeScript and React in the browser, or plain JavaScript when that is enough. PyTorch for the models. Docker and GitHub Actions to ship it, pytest and Playwright to test it.
 
 Certificates: CS50’s Introduction to Programming with Python (Harvard), React with TypeScript (Total TypeScript), Data or Specimens Only Research (CITI Program) and English B2 (Cambridge).
 
