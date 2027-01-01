@@ -15,7 +15,7 @@ Lately I also teach computers to read messy signals, like the first seconds of a
 
 My [portfolio](https://andrewtechtips.github.io/Portfolio-Website/) has the longer story of these projects, with things you can try yourself.
 
-<br />
+## Projects
 
 <a href="https://andrewtechtips.github.io/Portfolio-Website/foreshake/"><img align="right" width="46%" src="assets/foreshake.webp" alt="A relief map of Romania on a brass medal" /></a>
 
@@ -25,7 +25,7 @@ An earthquake sends a weak wave first. The one that does the damage comes second
 
 I trained it on four other regions and tested it on Romania, which it had never seen. It was clearly better than the classical method.
 
-[How I built it](https://andrewtechtips.github.io/Portfolio-Website/foreshake/) &emsp; [Open it](https://andrewtechtips.github.io/foreshake/) &emsp; [Code](https://github.com/AndrewTechTips/foreshake)
+[How I built Foreshake](https://andrewtechtips.github.io/Portfolio-Website/foreshake/) &emsp; [Open the site](https://andrewtechtips.github.io/foreshake/) &emsp; [Foreshake code](https://github.com/AndrewTechTips/foreshake)
 
 <br clear="all" /><br />
 
@@ -37,7 +37,7 @@ Take a photo of your plate and get the calories and macros of everything on it.
 
 I used to look each ingredient up in a nutrition database. On twenty real meal descriptions that was typically off by 16.5%. The model alone was off by 2.6%, so I switched the database off.
 
-[How I built it](https://andrewtechtips.github.io/Portfolio-Website/iron-log/) &emsp; [Open it](https://andrewtechtips.github.io/calorie-tracker/) &emsp; [Code](https://github.com/AndrewTechTips/calorie-tracker)
+[How I built Iron Log](https://andrewtechtips.github.io/Portfolio-Website/iron-log/) &emsp; [Open the app](https://andrewtechtips.github.io/calorie-tracker/) &emsp; [Iron Log code](https://github.com/AndrewTechTips/calorie-tracker)
 
 <br clear="all" /><br />
 
@@ -49,7 +49,7 @@ It watches the cameras you already own, tells people from shadows, and calls you
 
 It started as a small script that could email me five photos because one person walked past.
 
-[How I built it](https://andrewtechtips.github.io/Portfolio-Website/iot-vision-hub/) &emsp; [Live demo](https://andrewtechtips.github.io/iot-vision-hub/) &emsp; [Code](https://github.com/AndrewTechTips/iot-vision-hub)
+[How I built the hub](https://andrewtechtips.github.io/Portfolio-Website/iot-vision-hub/) &emsp; [Live demo](https://andrewtechtips.github.io/iot-vision-hub/) &emsp; [Hub code](https://github.com/AndrewTechTips/iot-vision-hub)
 
 <br clear="all" /><br />
 
@@ -61,7 +61,7 @@ UDP throws packets at the network and hopes. I wrote the part that checks what g
 
 Then I raced it against the TCP in Linux. On a slow link TCP still wins, 9.38 Mbit/s to my 7.25.
 
-[How I built it](https://andrewtechtips.github.io/Portfolio-Website/reliable-udp/) &emsp; [Code](https://github.com/AndrewTechTips/reliable-udp-transport)
+[How I built Reliable UDP](https://andrewtechtips.github.io/Portfolio-Website/reliable-udp/) &emsp; [Reliable UDP code](https://github.com/AndrewTechTips/reliable-udp-transport)
 
 <br clear="all" /><br />
 
@@ -73,7 +73,7 @@ A booking site for a small resort in Ibiza that doesn’t exist, with a 360° wa
 
 Two people can press Book in the same second. I didn’t want to trust my own code with that, so the database refuses to sell a night twice.
 
-[Visit it](https://andrewtechtips.github.io/isla-blanca/) &emsp; [Code](https://github.com/AndrewTechTips/isla-blanca)
+[Visit the site](https://andrewtechtips.github.io/isla-blanca/) &emsp; [Isla Blanca code](https://github.com/AndrewTechTips/isla-blanca)
 
 <br clear="all" /><br />
 
@@ -87,15 +87,15 @@ I’ll write more about it once I’ve defended it.
 
 <br clear="all" /><br />
 
-### Smaller ones I still like
+## Smaller ones I still like
 
-- [Commons](https://github.com/AndrewTechTips/social-feed-application), a small public square where you can read, post, comment and vote ([try it](https://andrewtechtips.github.io/social-feed-application/))
+- [Commons](https://github.com/AndrewTechTips/social-feed-application), a small public square where you can read, post, comment and vote ([open Commons](https://andrewtechtips.github.io/social-feed-application/))
 - [TCP congestion lab](https://github.com/AndrewTechTips/tcp-congestion-lab), where six protocols share one bad router and you watch every packet it drops
-- [ODE Solver](https://github.com/AndrewTechTips/Project_Calcul_Numeric), where three methods chase the exact answer of an equation you type ([try it](https://numerical-flow.streamlit.app/))
+- [ODE Solver](https://github.com/AndrewTechTips/Project_Calcul_Numeric), where three methods chase the exact answer of an equation you type ([open the solver](https://numerical-flow.streamlit.app/))
 
 The rest are in the [repositories](https://github.com/AndrewTechTips?tab=repositories), all the way down to [the first page I ever made](https://github.com/AndrewTechTips/odin-recipes), a list of recipes.
 
-### What I work with
+## What I work with
 
 Python, FastAPI and PostgreSQL on the server. TypeScript and React in the browser, or plain JavaScript when that is enough. PyTorch for the models. Docker and GitHub Actions to get it out, pytest and Playwright to sleep at night.
 
