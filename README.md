@@ -7,7 +7,7 @@
 </a>
 </p>
 
-I study computer science in Constanța, Romania, and I build web apps from the database to the screen. Then I keep them running, which has taught me more than building them.
+I study computer science in Constanța, Romania, and I build full-stack apps, from the database to the screen. Then I keep them running, which has taught me more than building them.
 
 Lately I have been moving towards machine learning. I started with two projects: Foreshake, which listens to earthquakes, and my thesis, which reads heartbeats printed on paper. I like that I can be sure of an idea, measure it, and find out I was wrong.
 
@@ -57,7 +57,7 @@ I used to look each ingredient up in a nutrition database. On twenty real meal d
 
 ### IoT Vision Hub
 
-It watches the cameras you already own, tells people from shadows, and sends an alert to your phone when somebody lingers at the door. The video never has to leave your network.
+It watches the cameras you already own, finds the people in the picture, and sends an alert to your phone when somebody stays too long at the door. The video never has to leave your network.
 
 It started as a small script that could email me five photos because one person walked past.
 
