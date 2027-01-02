@@ -9,7 +9,7 @@
 
 I study computer science in Constanța, Romania, and I build web apps from the database to the screen. Then I keep them running, which has taught me more than building them.
 
-Lately I also teach computers to read messy signals, like the first seconds of an earthquake or a heartbeat printed on paper. I like that I can be sure of an idea, measure it, and find out I was wrong.
+Lately I have been moving towards machine learning. I started with two projects: Foreshake, which listens to earthquakes, and my thesis, which reads heartbeats printed on paper. I like that I can be sure of an idea, measure it, and find out I was wrong.
 
 **I’m looking for a junior full-stack role or an internship.** If there is some machine learning in it, even better. You can write to me at [condrea.andrey777@gmail.com](mailto:condrea.andrey777@gmail.com) or find me on [LinkedIn](https://linkedin.com/in/andrei-condrea-b32148346).
 
@@ -93,9 +93,19 @@ Two people can press Book in the same second. I didn’t want to trust my own co
 
 - [Commons](https://github.com/AndrewTechTips/social-feed-application), a small social site where you can read, post, comment and vote ([open Commons](https://andrewtechtips.github.io/social-feed-application/))
 - [TCP congestion lab](https://github.com/AndrewTechTips/tcp-congestion-lab), where six protocols send data through the same bad router and you see every packet it drops
-- [ODE Solver](https://github.com/AndrewTechTips/Project_Calcul_Numeric), where you type a differential equation and compare three numerical methods with the exact answer ([open the solver](https://numerical-flow.streamlit.app/))
+- [ODE Solver](https://github.com/AndrewTechTips/Project_Calcul_Numeric), where you type a differential equation and compare three numerical methods with the exact answer, made with two classmates ([open the solver](https://numerical-flow.streamlit.app/))
 
-The rest are in the [repositories](https://github.com/AndrewTechTips?tab=repositories), all the way down to [the first page I ever made](https://github.com/AndrewTechTips/odin-recipes), a list of recipes.
+## How I got here
+
+My first page was [a list of recipes](https://github.com/AndrewTechTips/odin-recipes), in October 2025. Most of what I made after it is public too, so you can follow the whole way:
+
+- **Until April 2026:** HTML, CSS and JavaScript with The Odin Project, from the recipes to [a game of Battleship](https://github.com/AndrewTechTips/Project-BattleShip), with a [hash map](https://github.com/AndrewTechTips/HashMap-Implementation) and other data structures along the way.
+- **Spring 2026:** Python, from small scripts to desktop and web apps. In May I started [IoT Vision Hub](https://github.com/AndrewTechTips/iot-vision-hub).
+- **Summer 2026:** Flask, Django, then FastAPI with a real database behind it, in [Commons](https://github.com/AndrewTechTips/social-feed-application) and [Iron Log](https://github.com/AndrewTechTips/calorie-tracker).
+- **Autumn 2026:** [Isla Blanca](https://github.com/AndrewTechTips/isla-blanca), and how networks work underneath, in [Reliable UDP](https://github.com/AndrewTechTips/reliable-udp-transport).
+- **December 2026:** a model trained on real earthquakes, in [Foreshake](https://github.com/AndrewTechTips/foreshake).
+
+All of them are in the [repositories](https://github.com/AndrewTechTips?tab=repositories).
 
 ## What I work with
 
